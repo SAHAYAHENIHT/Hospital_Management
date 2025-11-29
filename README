@@ -5,7 +5,7 @@ Clone the repository (if not already done):
 git clone git remote add origin https://github.com/SAHAYAHENIHT/Hospital_Management.git
 git branch -M main
 git push -u origin main
-cd HospitalManagement-dist
+cd HospitalManagement_dist
 
 
 Create a virtual environment:
@@ -61,3 +61,4 @@ To stop the server, press CTRL + C.
 To deactivate the virtual environment after use:
 
 deactivate
+
